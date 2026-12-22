@@ -1,0 +1,1 @@
+# Kernel-Grubu-Isletim-Sistemleri-Odevi
