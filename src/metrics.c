@@ -114,16 +114,16 @@ void metrics_report(Buffer *buffers, int buffer_count, double elapsed_ms)
     /* 2) Kilit çekişme özeti */
     int most_contended = SYNC_NONE;
     printf("\nKilit Çekişme Özeti:\n");
-    printf("  %-8s %12s %12s %11s\n",
-           "Kilit", "Alınma", "Bekleme", "Çekişme(%)");
+    printf("  %-8s %12s %12s %13s\n",
+           "Kilit", "Alınma", "Bekleme", "Bekl./Alınma");
     for (int i = 0; i < snap.lock_count; i++) {
         const LockInfo *li = &snap.locks[i];
-        double pct = (li->acquire_count > 0)
-                         ? (100.0 * (double)li->contention_count /
-                            (double)li->acquire_count)
-                         : 0.0;
-        printf("  %-8s %12lu %12lu %10.2f%%\n",
-               li->name, li->acquire_count, li->contention_count, pct);
+        double ratio = (li->acquire_count > 0)
+                           ? ((double)li->contention_count /
+                              (double)li->acquire_count)
+                           : 0.0;
+        printf("  %-8s %12lu %12lu %12.2f\n",
+               li->name, li->acquire_count, li->contention_count, ratio);
 
         if (most_contended == SYNC_NONE ||
             li->contention_count > snap.locks[most_contended].contention_count) {

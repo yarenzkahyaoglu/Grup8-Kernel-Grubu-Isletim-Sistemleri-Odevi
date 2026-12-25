@@ -404,9 +404,9 @@ static void *monitor_main(void *arg)
                 stats_data.recovered_count++;
                 pthread_mutex_unlock(&stats_mutex);
 
-                log_event("[KURTARMA] Kurban: %s (%s kilidini bırakıp yeniden deneyecek)",
+                log_event("[KURTARMA] Kurban: %s (%s kilidini beklemekten vazgeçip elindeki kilidi bırakacak)",
                           snap.threads[victim].name, snap.locks[lock_id].name);
-                printf("[KURTARMA] Kurban: %s (%s kilidini bırakıp yeniden deneyecek)\n",
+                printf("[KURTARMA] Kurban: %s (%s kilidini beklemekten vazgeçip elindeki kilidi bırakacak)\n",
                        snap.threads[victim].name, snap.locks[lock_id].name);
             } else {
                 log_event("[KURTARMA] Durum değişti, kurban işaretlenmedi");
