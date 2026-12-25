@@ -3,6 +3,7 @@
  */
 #include "utils.h"
 
+#include <errno.h>
 #include <pthread.h>
 #include <stdarg.h>
 #include <stdio.h>
@@ -19,6 +20,20 @@ double time_now_ms(void)
 
     clock_gettime(CLOCK_MONOTONIC, &now);
     return (double)now.tv_sec * 1000.0 + (double)now.tv_nsec / 1000000.0;
+}
+
+void sleep_ms(int ms)
+{
+    struct timespec remaining;
+
+    if (ms <= 0)
+        return;
+    remaining.tv_sec = ms / 1000;
+    remaining.tv_nsec = (long)(ms % 1000) * 1000000L;
+
+    /* Uyku bir sinyalle bölünürse kalan süre kadar yeniden uyunur */
+    while (nanosleep(&remaining, &remaining) == -1 && errno == EINTR)
+        ;
 }
 
 int log_open(const char *path)
