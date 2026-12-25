@@ -1,0 +1,43 @@
+4 iş parçacığı, 1 tampon, 60 saniye çalışıyor...
+[İZLEYİCİ] Bloke: 0 | Kilit bekleyen: 0 | En çok beklenen kilit: yok
+[İZLEYİCİ] Bloke: 0 | Kilit bekleyen: 0 | En çok beklenen kilit: yok
+[İZLEYİCİ] Bloke: 0 | Kilit bekleyen: 0 | En çok beklenen kilit: yok
+[İZLEYİCİ] Bloke: 0 | Kilit bekleyen: 0 | En çok beklenen kilit: yok
+[İZLEYİCİ] Bloke: 0 | Kilit bekleyen: 0 | En çok beklenen kilit: yok
+[İZLEYİCİ] Bloke: 0 | Kilit bekleyen: 0 | En çok beklenen kilit: yok
+[İZLEYİCİ] Bloke: 0 | Kilit bekleyen: 0 | En çok beklenen kilit: yok
+[İZLEYİCİ] Bloke: 0 | Kilit bekleyen: 0 | En çok beklenen kilit: yok
+[İZLEYİCİ] Bloke: 0 | Kilit bekleyen: 0 | En çok beklenen kilit: yok
+[İZLEYİCİ] Bloke: 0 | Kilit bekleyen: 0 | En çok beklenen kilit: yok
+[İZLEYİCİ] Bloke: 0 | Kilit bekleyen: 0 | En çok beklenen kilit: yok
+
+Tampon denetimi (eklenen = çıkarılan + kalan)
+  A: 11279 = 11278 + 1  DOĞRU
+
+=== PERFORMANS RAPORU (Süre: 60.001 s) ===
+
+Tampon Özeti:
+  Tampon   Kapasite    Eklenen Çıkarılan    Kalan   Eklenen/sn
+  A               6      11279      11278        1       187.98
+  Toplam -> Eklenen: 11279 (187.98/sn), Çıkarılan: 11278 (187.96/sn), Kalan: 1
+
+Kilit Çekişme Özeti:
+  Kilit         Alınma      Bekleme Bekl./Alınma
+  A               22557         6159         0.27
+  En çok çekişilen kilit: A (6159 kez bekleme)
+
+İş Parçacığı Özeti:
+  Ad       Üretilen Tüketilen KilitBk(ms)   Bloke(ms)    BekSy  OrtBk(ms) İşlem/sn Durum
+  P1           5642        0      683.15        0.00     2197      0.311      94.03 Bitti
+  P2           5637        0      703.48        0.00     2283      0.308      93.95 Bitti
+  C1              0     5639      249.66      840.57     3177      0.343      93.98 Bitti
+  C2              0     5639      311.20      811.92     3291      0.341      93.98 Bitti
+  Toplam -> Kilit bekleme: 1947.49 ms, Tampon bloke: 1652.49 ms
+
+Kilitlenme İzleme Özeti:
+  Tarama sayısı          : 598 (100 ms aralıkla)
+  Tespit edilen kilitlenme: 0
+  Kurtarılan kilitlenme  : 0
+  Anlık en çok beklenen kilit: A (aynı anda 3 bekleyen)
+
+Ayrıntılı log: calisma.log

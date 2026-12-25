@@ -1,0 +1,53 @@
+14 iş parçacığı, 1 tampon, 60 saniye çalışıyor...
+[İZLEYİCİ] Bloke: 10 -> C1(boş, 60ms), C2(boş, 109ms), C3(boş, 58ms), C4(boş, 8ms), C5(boş, 109ms), C6(boş, 60ms), C7(boş, 58ms), C8(boş, 9ms), C9(boş, 9ms), C10(boş, 8ms) | Kilit bekleyen: 0 | En çok beklenen kilit: yok
+[İZLEYİCİ] Bloke: 10 -> C1(boş, 82ms), C2(boş, 31ms), C3(boş, 31ms), C4(boş, 83ms), C5(boş, 81ms), C6(boş, 33ms), C7(boş, 31ms), C8(boş, 132ms), C9(boş, 132ms), C10(boş, 81ms) | Kilit bekleyen: 0 | En çok beklenen kilit: yok
+[İZLEYİCİ] Bloke: 6 -> C1(boş, 46ms), C4(boş, 47ms), C5(boş, 47ms), C6(boş, 97ms), C8(boş, 97ms), C10(boş, 46ms) | Kilit bekleyen: 0 | En çok beklenen kilit: yok
+[İZLEYİCİ] Bloke: 10 -> C1(boş, 18ms), C2(boş, 67ms), C3(boş, 118ms), C4(boş, 16ms), C5(boş, 16ms), C6(boş, 68ms), C7(boş, 68ms), C8(boş, 69ms), C9(boş, 118ms), C10(boş, 18ms) | Kilit bekleyen: 0 | En çok beklenen kilit: yok
+[İZLEYİCİ] Bloke: 10 -> C1(boş, 128ms), C2(boş, 82ms), C3(boş, 130ms), C4(boş, 80ms), C5(boş, 78ms), C6(boş, 29ms), C7(boş, 37ms), C8(boş, 32ms), C9(boş, 87ms), C10(boş, 27ms) | Kilit bekleyen: 0 | En çok beklenen kilit: yok
+[İZLEYİCİ] Bloke: 10 -> C1(boş, 105ms), C2(boş, 56ms), C3(boş, 105ms), C4(boş, 54ms), C5(boş, 55ms), C6(boş, 4ms), C7(boş, 5ms), C8(boş, 7ms), C9(boş, 57ms), C10(boş, 4ms) | Kilit bekleyen: 0 | En çok beklenen kilit: yok
+[İZLEYİCİ] Bloke: 10 -> C1(boş, 71ms), C2(boş, 22ms), C3(boş, 71ms), C4(boş, 122ms), C5(boş, 21ms), C6(boş, 72ms), C7(boş, 72ms), C8(boş, 21ms), C9(boş, 22ms), C10(boş, 122ms) | Kilit bekleyen: 0 | En çok beklenen kilit: yok
+[İZLEYİCİ] Bloke: 10 -> C1(boş, 36ms), C2(boş, 86ms), C3(boş, 86ms), C4(boş, 37ms), C5(boş, 136ms), C6(boş, 35ms), C7(boş, 35ms), C8(boş, 87ms), C9(boş, 136ms), C10(boş, 85ms) | Kilit bekleyen: 0 | En çok beklenen kilit: yok
+[İZLEYİCİ] Bloke: 7 -> C1(boş, 46ms), C2(boş, 96ms), C3(boş, 45ms), C5(boş, 46ms), C7(boş, 5ms), C9(boş, 95ms), C10(boş, 55ms) | Kilit bekleyen: 0 | En çok beklenen kilit: yok
+[İZLEYİCİ] Bloke: 10 -> C1(boş, 70ms), C2(boş, 118ms), C3(boş, 67ms), C4(boş, 22ms), C5(boş, 78ms), C6(boş, 121ms), C7(boş, 17ms), C8(boş, 72ms), C9(boş, 27ms), C10(boş, 20ms) | Kilit bekleyen: 0 | En çok beklenen kilit: yok
+[İZLEYİCİ] Bloke: 9 -> C1(boş, 38ms), C2(boş, 87ms), C3(boş, 37ms), C4(boş, 37ms), C5(boş, 137ms), C6(boş, 99ms), C7(boş, 89ms), C8(boş, 48ms), C10(boş, 87ms) | Kilit bekleyen: 0 | En çok beklenen kilit: yok
+
+Tampon denetimi (eklenen = çıkarılan + kalan)
+  A: 4752 = 4752 + 0  DOĞRU
+
+=== PERFORMANS RAPORU (Süre: 60.002 s) ===
+
+Tampon Özeti:
+  Tampon   Kapasite    Eklenen Çıkarılan    Kalan   Eklenen/sn
+  A               5       4752       4752        0        79.20
+  Toplam -> Eklenen: 4752 (79.20/sn), Çıkarılan: 4752 (79.20/sn), Kalan: 0
+
+Kilit Çekişme Özeti:
+  Kilit         Alınma      Bekleme Bekl./Alınma
+  A                9512          876         0.09
+  En çok çekişilen kilit: A (876 kez bekleme)
+
+İş Parçacığı Özeti:
+  Ad       Üretilen Tüketilen KilitBk(ms)   Bloke(ms)    BekSy  OrtBk(ms) İşlem/sn Durum
+  P1           1188        0       49.02        0.00      144      0.340      19.80 Bitti
+  P2           1188        0       51.74        0.00      159      0.325      19.80 Bitti
+  P3           1188        0       35.39        0.00      109      0.325      19.80 Bitti
+  P4           1188        0       37.80        0.00      121      0.312      19.80 Bitti
+  C1              0      474        8.18    55036.25      517    106.469       7.90 Bitti
+  C2              0      475        9.38    55008.05      506    108.730       7.92 Bitti
+  C3              0      477        6.15    54989.50      501    109.772       7.95 Bitti
+  C4              0      476        8.93    55003.55      512    107.446       7.93 Bitti
+  C5              0      479        7.85    54970.21      506    108.652       7.98 Bitti
+  C6              0      473        5.32    55022.76      507    108.537       7.88 Bitti
+  C7              0      473        8.22    55017.20      512    107.472       7.88 Bitti
+  C8              0      477       13.29    54970.92      508    108.237       7.95 Bitti
+  C9              0      476       17.22    54984.43      511    107.635       7.93 Bitti
+  C10             0      472        9.10    55043.85      521    105.668       7.87 Bitti
+  Toplam -> Kilit bekleme: 267.60 ms, Tampon bloke: 550046.71 ms
+
+Kilitlenme İzleme Özeti:
+  Tarama sayısı          : 597 (100 ms aralıkla)
+  Tespit edilen kilitlenme: 0
+  Kurtarılan kilitlenme  : 0
+  Anlık en çok beklenen kilit: A (aynı anda 1 bekleyen)
+
+Ayrıntılı log: calisma.log
