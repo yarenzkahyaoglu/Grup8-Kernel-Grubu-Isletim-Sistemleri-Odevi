@@ -26,7 +26,7 @@
 #include <string.h>
 
 #define CONFIG_LINE_MAX     512
-#define DEFAULT_INTERVAL_MS 0   /* Süresi yazılmayan iş parçacığı için (örn. C3) */
+#define DEFAULT_INTERVAL_MS 2   /* Süresi yazılmayan iş parçacığı için (örn. C3) */
 
 /* Baştaki ve sondaki boşlukları (CRLF '\r' dahil) kırpar */
 static char *trim(char *s)

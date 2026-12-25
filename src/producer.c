@@ -30,12 +30,13 @@ void *producer_run(void *arg)
     while (!sync_should_stop()) {
         int item = atomic_fetch_add(&next_item, 1);
 
+        log_event("%s, %s tamponu için %d öğesini üretti",
+                  args->name, args->out->name, item);
+
         if (buffer_put(args->out, item) != SYNC_OK)
             break;
 
         metrics_record_produced(tid);
-        log_event("%s, %s tamponuna %d öğesini üretti",
-                  args->name, args->out->name, item);
 
         sleep_ms(args->interval_ms);
     }
