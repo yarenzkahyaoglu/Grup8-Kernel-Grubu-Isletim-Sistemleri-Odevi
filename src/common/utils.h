@@ -11,6 +11,12 @@
 double time_now_ms(void);
 
 /*
+ * Çağıran iş parçacığını verilen süre (ms) kadar uyutur. 0 veya negatif
+ * değerde beklemez. Elde kilit varken çağrılırsa kilit bırakılmaz.
+ */
+void sleep_ms(int ms);
+
+/*
  * Log dosyasını açar ve log saatini sıfırlar. İş parçacıkları başlamadan
  * önce çağrılır. path NULL ise veya hiç çağrılmazsa log ekrana yazılır.
  * Dönüş: başarılıysa 0, dosya açılamazsa -1.
