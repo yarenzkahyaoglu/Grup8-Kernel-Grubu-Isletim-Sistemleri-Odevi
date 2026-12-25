@@ -1,0 +1,1834 @@
+9 iş parçacığı, 2 tampon, 60 saniye çalışıyor...
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 0 | Kilit bekleyen: 9 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 0 | Kilit bekleyen: 9 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 0 | Kilit bekleyen: 9 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 0 | Kilit bekleyen: 9 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 0 | Kilit bekleyen: 9 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 0 | Kilit bekleyen: 9 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 1 -> P4(dolu, 97ms) | Kilit bekleyen: 8 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 1 -> P4(dolu, 197ms) | Kilit bekleyen: 8 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 95ms), P4(dolu, 297ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 196ms), P4(dolu, 397ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 296ms), P4(dolu, 497ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 396ms), P4(dolu, 598ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 496ms), P4(dolu, 698ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 597ms), P4(dolu, 798ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 697ms), P4(dolu, 898ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 797ms), P4(dolu, 998ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 897ms), P4(dolu, 1099ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 997ms), P4(dolu, 1199ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 1098ms), P4(dolu, 1299ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 1198ms), P4(dolu, 1399ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 1298ms), P4(dolu, 1500ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 1398ms), P4(dolu, 1600ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 1499ms), P4(dolu, 1700ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 1599ms), P4(dolu, 1800ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 1699ms), P4(dolu, 1900ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 1799ms), P4(dolu, 2001ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 1899ms), P4(dolu, 2101ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 1999ms), P4(dolu, 2201ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 2100ms), P4(dolu, 2301ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 2200ms), P4(dolu, 2401ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 2300ms), P4(dolu, 2502ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 2400ms), P4(dolu, 2602ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 2501ms), P4(dolu, 2702ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 2601ms), P4(dolu, 2802ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 2701ms), P4(dolu, 2903ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 2801ms), P4(dolu, 3003ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 2901ms), P4(dolu, 3103ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 3002ms), P4(dolu, 3203ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 3102ms), P4(dolu, 3303ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 3202ms), P4(dolu, 3404ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 3302ms), P4(dolu, 3504ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 3402ms), P4(dolu, 3604ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 3503ms), P4(dolu, 3704ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 3603ms), P4(dolu, 3804ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 3703ms), P4(dolu, 3905ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 3803ms), P4(dolu, 4005ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 3903ms), P4(dolu, 4105ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 4004ms), P4(dolu, 4205ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 4104ms), P4(dolu, 4305ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 4204ms), P4(dolu, 4406ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 4304ms), P4(dolu, 4506ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 4405ms), P4(dolu, 4606ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 4505ms), P4(dolu, 4706ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 4605ms), P4(dolu, 4807ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 4705ms), P4(dolu, 4907ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 4806ms), P4(dolu, 5007ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 4906ms), P4(dolu, 5107ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 5006ms), P4(dolu, 5207ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 5106ms), P4(dolu, 5308ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 5206ms), P4(dolu, 5408ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 5306ms), P4(dolu, 5508ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 5407ms), P4(dolu, 5608ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 5507ms), P4(dolu, 5708ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 5607ms), P4(dolu, 5809ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 5707ms), P4(dolu, 5909ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 5807ms), P4(dolu, 6009ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 5908ms), P4(dolu, 6109ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 6008ms), P4(dolu, 6209ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 6108ms), P4(dolu, 6310ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 6208ms), P4(dolu, 6410ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 6309ms), P4(dolu, 6510ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 6409ms), P4(dolu, 6610ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 6509ms), P4(dolu, 6711ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 6609ms), P4(dolu, 6811ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 6709ms), P4(dolu, 6911ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 6810ms), P4(dolu, 7011ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 6910ms), P4(dolu, 7111ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 7010ms), P4(dolu, 7212ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 7110ms), P4(dolu, 7312ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 7210ms), P4(dolu, 7412ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 7311ms), P4(dolu, 7512ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 7411ms), P4(dolu, 7612ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 7511ms), P4(dolu, 7713ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 7611ms), P4(dolu, 7813ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 7712ms), P4(dolu, 7913ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 7812ms), P4(dolu, 8013ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 7912ms), P4(dolu, 8114ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C3 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 8012ms), P4(dolu, 8214ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C1 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 8112ms), P4(dolu, 8314ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C3 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 8213ms), P4(dolu, 8414ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C1 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 8313ms), P4(dolu, 8514ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C3 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 8413ms), P4(dolu, 8615ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C1 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P3(dolu, 8513ms), P4(dolu, 8715ms), C5(boş, 82ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C3 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P3(dolu, 8614ms), P4(dolu, 8815ms), C5(boş, 182ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C1 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P3(dolu, 8714ms), P4(dolu, 8915ms), C5(boş, 282ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C3 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P3(dolu, 8814ms), P4(dolu, 9015ms), C5(boş, 383ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C1 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P3(dolu, 8914ms), P4(dolu, 9116ms), C5(boş, 483ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C3 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P3(dolu, 9014ms), P4(dolu, 9216ms), C5(boş, 583ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C1 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P3(dolu, 9115ms), P4(dolu, 9316ms), C5(boş, 683ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C3 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P3(dolu, 9215ms), P4(dolu, 9417ms), C5(boş, 784ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C1 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P3(dolu, 9315ms), P4(dolu, 9517ms), C5(boş, 884ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C3 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P3(dolu, 9415ms), P4(dolu, 9617ms), C5(boş, 984ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C1 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P3(dolu, 9516ms), P4(dolu, 9717ms), C5(boş, 1084ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C3 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P3(dolu, 9616ms), P4(dolu, 9818ms), C5(boş, 1185ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C1 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P3(dolu, 9716ms), P4(dolu, 9918ms), C5(boş, 1285ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C3 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P3(dolu, 9817ms), P4(dolu, 10018ms), C5(boş, 1385ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C1 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P3(dolu, 9917ms), P4(dolu, 10119ms), C5(boş, 1486ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C3 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P3(dolu, 10017ms), P4(dolu, 10219ms), C5(boş, 1586ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C1 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P3(dolu, 10117ms), P4(dolu, 10319ms), C5(boş, 1686ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C3 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P3(dolu, 10218ms), P4(dolu, 10419ms), C5(boş, 1786ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C1 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P3(dolu, 10318ms), P4(dolu, 10519ms), C5(boş, 1886ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C3 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P3(dolu, 10418ms), P4(dolu, 10620ms), C5(boş, 1987ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C1 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P3(dolu, 10518ms), P4(dolu, 10720ms), C5(boş, 2087ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C3 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P3(dolu, 10618ms), P4(dolu, 10820ms), C5(boş, 2187ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C1 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P3(dolu, 10719ms), P4(dolu, 10920ms), C5(boş, 2287ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C3 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P3(dolu, 10819ms), P4(dolu, 11020ms), C5(boş, 2387ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C1 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P3(dolu, 10919ms), P4(dolu, 11121ms), C5(boş, 2488ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C3 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P3(dolu, 11019ms), P4(dolu, 11221ms), C5(boş, 2588ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C1 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 11119ms), P4(dolu, 11321ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C3 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 11220ms), P4(dolu, 11422ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C1 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 11320ms), P4(dolu, 11522ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C3 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 11420ms), P4(dolu, 11622ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C1 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 11521ms), P4(dolu, 11722ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C3 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 11621ms), P4(dolu, 11822ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C1 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 11721ms), P4(dolu, 11923ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C3 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 11822ms), P4(dolu, 12023ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C1 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 11922ms), P4(dolu, 12123ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C3 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 12022ms), P4(dolu, 12223ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C1 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 12122ms), P4(dolu, 12324ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C3 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 12222ms), P4(dolu, 12424ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C1 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 12323ms), P4(dolu, 12524ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C3 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 12423ms), P4(dolu, 12624ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C1 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 12523ms), P4(dolu, 12725ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C3 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 81ms), P3(dolu, 12623ms), P4(dolu, 12825ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C1 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 80ms), P3(dolu, 12723ms), P4(dolu, 12925ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C3 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 180ms), P3(dolu, 12824ms), P4(dolu, 13025ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C1 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 99ms), P3(dolu, 12924ms), P4(dolu, 13125ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C3 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 199ms), P3(dolu, 13024ms), P4(dolu, 13226ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C1 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 98ms), P3(dolu, 13124ms), P4(dolu, 13326ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C3 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 199ms), P3(dolu, 13225ms), P4(dolu, 13426ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C1 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 299ms), P3(dolu, 13325ms), P4(dolu, 13527ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C3 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 399ms), P3(dolu, 13425ms), P4(dolu, 13627ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 96ms), P3(dolu, 13525ms), P4(dolu, 13727ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 196ms), P3(dolu, 13626ms), P4(dolu, 13827ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 297ms), P3(dolu, 13726ms), P4(dolu, 13927ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 397ms), P3(dolu, 13826ms), P4(dolu, 14028ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 497ms), P3(dolu, 13926ms), P4(dolu, 14128ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 597ms), P3(dolu, 14026ms), P4(dolu, 14228ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 697ms), P3(dolu, 14127ms), P4(dolu, 14328ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 798ms), P3(dolu, 14227ms), P4(dolu, 14428ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 898ms), P3(dolu, 14327ms), P4(dolu, 14528ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 998ms), P3(dolu, 14427ms), P4(dolu, 14629ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 1098ms), P3(dolu, 14527ms), P4(dolu, 14729ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 1199ms), P3(dolu, 14628ms), P4(dolu, 14829ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 1299ms), P3(dolu, 14728ms), P4(dolu, 14929ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 1399ms), P3(dolu, 14828ms), P4(dolu, 15030ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 1500ms), P3(dolu, 14929ms), P4(dolu, 15131ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 1600ms), P3(dolu, 15029ms), P4(dolu, 15231ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 1700ms), P3(dolu, 15129ms), P4(dolu, 15331ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 1801ms), P3(dolu, 15230ms), P4(dolu, 15431ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 1901ms), P3(dolu, 15330ms), P4(dolu, 15531ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 2001ms), P3(dolu, 15430ms), P4(dolu, 15632ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 2101ms), P3(dolu, 15530ms), P4(dolu, 15732ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 2202ms), P3(dolu, 15631ms), P4(dolu, 15832ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 2302ms), P3(dolu, 15731ms), P4(dolu, 15932ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 2402ms), P3(dolu, 15831ms), P4(dolu, 16033ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 2502ms), P3(dolu, 15931ms), P4(dolu, 16133ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C1 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 2603ms), P3(dolu, 16032ms), P4(dolu, 16233ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C3 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 16132ms), P4(dolu, 16333ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C1 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 83ms), P3(dolu, 16232ms), P4(dolu, 16434ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C3 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 16333ms), P4(dolu, 16534ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C1 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 82ms), P3(dolu, 16433ms), P4(dolu, 16634ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C3 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 81ms), P3(dolu, 16533ms), P4(dolu, 16735ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C1 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 181ms), P3(dolu, 16633ms), P4(dolu, 16835ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C3 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 281ms), P3(dolu, 16734ms), P4(dolu, 16935ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C1 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 16834ms), P4(dolu, 17035ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C3 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 16934ms), P4(dolu, 17135ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C1 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 4 -> P1(dolu, 98ms), P2(dolu, 98ms), P3(dolu, 17034ms), P4(dolu, 17236ms) | Kilit bekleyen: 5 | En çok beklenen kilit: A (3 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C3 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 199ms), P3(dolu, 17134ms), P4(dolu, 17336ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C1 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 299ms), P3(dolu, 17235ms), P4(dolu, 17436ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C3 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 96ms), P3(dolu, 17335ms), P4(dolu, 17536ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C1 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 196ms), P3(dolu, 17435ms), P4(dolu, 17637ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C3 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 296ms), P3(dolu, 17535ms), P4(dolu, 17737ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 94ms), P3(dolu, 17636ms), P4(dolu, 17837ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C3 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 195ms), P3(dolu, 17736ms), P4(dolu, 17937ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C1 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 17836ms), P4(dolu, 18037ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C3 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 92ms), P3(dolu, 17936ms), P4(dolu, 18138ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C1 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 192ms), P3(dolu, 18036ms), P4(dolu, 18238ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 91ms), P3(dolu, 18136ms), P4(dolu, 18338ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C1 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 192ms), P3(dolu, 18237ms), P4(dolu, 18438ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C3 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 90ms), P3(dolu, 18337ms), P4(dolu, 18539ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C1 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 190ms), P3(dolu, 18437ms), P4(dolu, 18639ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C3 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 290ms), P3(dolu, 18537ms), P4(dolu, 18739ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C1 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 390ms), P3(dolu, 18638ms), P4(dolu, 18839ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 88ms), P3(dolu, 18738ms), P4(dolu, 18939ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 188ms), P3(dolu, 18838ms), P4(dolu, 19040ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 288ms), P3(dolu, 18938ms), P4(dolu, 19140ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 388ms), P3(dolu, 19039ms), P4(dolu, 19240ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 489ms), P3(dolu, 19139ms), P4(dolu, 19340ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 589ms), P3(dolu, 19239ms), P4(dolu, 19441ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 689ms), P3(dolu, 19339ms), P4(dolu, 19541ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 789ms), P3(dolu, 19439ms), P4(dolu, 19641ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 889ms), P3(dolu, 19540ms), P4(dolu, 19741ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 990ms), P3(dolu, 19640ms), P4(dolu, 19841ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 1090ms), P3(dolu, 19740ms), P4(dolu, 19942ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 1190ms), P3(dolu, 19840ms), P4(dolu, 20042ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 1290ms), P3(dolu, 19941ms), P4(dolu, 20142ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 1391ms), P3(dolu, 20041ms), P4(dolu, 20242ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 1491ms), P3(dolu, 20141ms), P4(dolu, 20343ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 1591ms), P3(dolu, 20241ms), P4(dolu, 20443ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 1691ms), P3(dolu, 20341ms), P4(dolu, 20543ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 1791ms), P3(dolu, 20442ms), P4(dolu, 20643ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 1892ms), P3(dolu, 20542ms), P4(dolu, 20743ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 1992ms), P3(dolu, 20642ms), P4(dolu, 20844ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 2092ms), P3(dolu, 20742ms), P4(dolu, 20944ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 2192ms), P3(dolu, 20842ms), P4(dolu, 21044ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 2292ms), P3(dolu, 20943ms), P4(dolu, 21144ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 2393ms), P3(dolu, 21043ms), P4(dolu, 21244ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 2493ms), P3(dolu, 21143ms), P4(dolu, 21345ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 2593ms), P3(dolu, 21243ms), P4(dolu, 21445ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 2693ms), P3(dolu, 21344ms), P4(dolu, 21545ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 2794ms), P3(dolu, 21444ms), P4(dolu, 21645ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 2894ms), P3(dolu, 21544ms), P4(dolu, 21745ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 2994ms), P3(dolu, 21644ms), P4(dolu, 21846ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 3094ms), P3(dolu, 21744ms), P4(dolu, 21946ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 3194ms), P3(dolu, 21845ms), P4(dolu, 22046ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 3294ms), P3(dolu, 21945ms), P4(dolu, 22146ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 3395ms), P3(dolu, 22045ms), P4(dolu, 22246ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 3495ms), P3(dolu, 22145ms), P4(dolu, 22347ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 3595ms), P3(dolu, 22245ms), P4(dolu, 22447ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 3695ms), P3(dolu, 22346ms), P4(dolu, 22547ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 3795ms), P3(dolu, 22446ms), P4(dolu, 22647ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 3896ms), P3(dolu, 22546ms), P4(dolu, 22747ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 3996ms), P3(dolu, 22646ms), P4(dolu, 22848ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 4096ms), P3(dolu, 22746ms), P4(dolu, 22948ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 4196ms), P3(dolu, 22847ms), P4(dolu, 23048ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 4297ms), P3(dolu, 22947ms), P4(dolu, 23148ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 4397ms), P3(dolu, 23047ms), P4(dolu, 23248ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 4497ms), P3(dolu, 23147ms), P4(dolu, 23349ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 4597ms), P3(dolu, 23247ms), P4(dolu, 23449ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 4697ms), P3(dolu, 23348ms), P4(dolu, 23549ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 4797ms), P3(dolu, 23448ms), P4(dolu, 23649ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 4898ms), P3(dolu, 23548ms), P4(dolu, 23749ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 4998ms), P3(dolu, 23648ms), P4(dolu, 23850ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 5098ms), P3(dolu, 23748ms), P4(dolu, 23950ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 5198ms), P3(dolu, 23849ms), P4(dolu, 24050ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 5298ms), P3(dolu, 23949ms), P4(dolu, 24150ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 5399ms), P3(dolu, 24049ms), P4(dolu, 24250ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 5499ms), P3(dolu, 24149ms), P4(dolu, 24351ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 5599ms), P3(dolu, 24249ms), P4(dolu, 24451ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 5699ms), P3(dolu, 24350ms), P4(dolu, 24551ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 5800ms), P3(dolu, 24450ms), P4(dolu, 24651ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 5900ms), P3(dolu, 24550ms), P4(dolu, 24752ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 6000ms), P3(dolu, 24650ms), P4(dolu, 24852ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 6100ms), P3(dolu, 24751ms), P4(dolu, 24952ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 6200ms), P3(dolu, 24851ms), P4(dolu, 25052ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 6301ms), P3(dolu, 24951ms), P4(dolu, 25152ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 6401ms), P3(dolu, 25051ms), P4(dolu, 25253ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 6501ms), P3(dolu, 25151ms), P4(dolu, 25353ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 6601ms), P3(dolu, 25252ms), P4(dolu, 25453ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 6702ms), P3(dolu, 25352ms), P4(dolu, 25553ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 6802ms), P3(dolu, 25452ms), P4(dolu, 25654ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 6902ms), P3(dolu, 25552ms), P4(dolu, 25754ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 7002ms), P3(dolu, 25652ms), P4(dolu, 25854ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 7102ms), P3(dolu, 25753ms), P4(dolu, 25954ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 7203ms), P3(dolu, 25853ms), P4(dolu, 26054ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 7303ms), P3(dolu, 25953ms), P4(dolu, 26155ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 7403ms), P3(dolu, 26053ms), P4(dolu, 26255ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 7503ms), P3(dolu, 26153ms), P4(dolu, 26355ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 7603ms), P3(dolu, 26254ms), P4(dolu, 26455ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 7704ms), P3(dolu, 26354ms), P4(dolu, 26555ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 7804ms), P3(dolu, 26454ms), P4(dolu, 26656ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 7904ms), P3(dolu, 26554ms), P4(dolu, 26756ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 8004ms), P3(dolu, 26654ms), P4(dolu, 26856ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 8104ms), P3(dolu, 26755ms), P4(dolu, 26956ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 8205ms), P3(dolu, 26855ms), P4(dolu, 27056ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 8305ms), P3(dolu, 26955ms), P4(dolu, 27157ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 8405ms), P3(dolu, 27055ms), P4(dolu, 27257ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 8505ms), P3(dolu, 27155ms), P4(dolu, 27357ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 8605ms), P3(dolu, 27256ms), P4(dolu, 27457ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 8706ms), P3(dolu, 27356ms), P4(dolu, 27557ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 8806ms), P3(dolu, 27456ms), P4(dolu, 27658ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 8906ms), P3(dolu, 27556ms), P4(dolu, 27758ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 9006ms), P3(dolu, 27657ms), P4(dolu, 27858ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 9107ms), P3(dolu, 27757ms), P4(dolu, 27958ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 9207ms), P3(dolu, 27857ms), P4(dolu, 28059ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 9307ms), P3(dolu, 27957ms), P4(dolu, 28159ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 9407ms), P3(dolu, 28057ms), P4(dolu, 28259ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 9507ms), P3(dolu, 28158ms), P4(dolu, 28359ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 9608ms), P3(dolu, 28258ms), P4(dolu, 28459ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 9708ms), P3(dolu, 28358ms), P4(dolu, 28560ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 9808ms), P3(dolu, 28458ms), P4(dolu, 28660ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 9908ms), P3(dolu, 28559ms), P4(dolu, 28760ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 10009ms), P3(dolu, 28659ms), P4(dolu, 28860ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 10109ms), P3(dolu, 28759ms), P4(dolu, 28961ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 10209ms), P3(dolu, 28859ms), P4(dolu, 29061ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 10309ms), P3(dolu, 28960ms), P4(dolu, 29161ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 10409ms), P3(dolu, 29060ms), P4(dolu, 29261ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 10510ms), P3(dolu, 29160ms), P4(dolu, 29361ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 10610ms), P3(dolu, 29260ms), P4(dolu, 29462ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 10710ms), P3(dolu, 29360ms), P4(dolu, 29562ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 10810ms), P3(dolu, 29461ms), P4(dolu, 29662ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 10910ms), P3(dolu, 29561ms), P4(dolu, 29762ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 11011ms), P3(dolu, 29661ms), P4(dolu, 29862ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 11111ms), P3(dolu, 29761ms), P4(dolu, 29963ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 11211ms), P3(dolu, 29861ms), P4(dolu, 30063ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 11311ms), P3(dolu, 29961ms), P4(dolu, 30163ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 11411ms), P3(dolu, 30062ms), P4(dolu, 30263ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 11512ms), P3(dolu, 30162ms), P4(dolu, 30363ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 11612ms), P3(dolu, 30262ms), P4(dolu, 30464ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 11712ms), P3(dolu, 30362ms), P4(dolu, 30564ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 11812ms), P3(dolu, 30463ms), P4(dolu, 30664ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 11913ms), P3(dolu, 30563ms), P4(dolu, 30764ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 12013ms), P3(dolu, 30663ms), P4(dolu, 30865ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 12113ms), P3(dolu, 30763ms), P4(dolu, 30965ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 12213ms), P3(dolu, 30863ms), P4(dolu, 31065ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 12314ms), P3(dolu, 30964ms), P4(dolu, 31165ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 12414ms), P3(dolu, 31064ms), P4(dolu, 31266ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 12514ms), P3(dolu, 31164ms), P4(dolu, 31366ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 12614ms), P3(dolu, 31264ms), P4(dolu, 31466ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 12714ms), P3(dolu, 31365ms), P4(dolu, 31566ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 12815ms), P3(dolu, 31465ms), P4(dolu, 31666ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 12915ms), P3(dolu, 31565ms), P4(dolu, 31767ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 13015ms), P3(dolu, 31665ms), P4(dolu, 31867ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 13115ms), P3(dolu, 31765ms), P4(dolu, 31967ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 13215ms), P3(dolu, 31866ms), P4(dolu, 32067ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 13316ms), P3(dolu, 31966ms), P4(dolu, 32167ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 13416ms), P3(dolu, 32066ms), P4(dolu, 32268ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 13516ms), P3(dolu, 32166ms), P4(dolu, 32368ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 13616ms), P3(dolu, 32266ms), P4(dolu, 32468ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 13716ms), P3(dolu, 32367ms), P4(dolu, 32568ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 13817ms), P3(dolu, 32467ms), P4(dolu, 32668ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 13917ms), P3(dolu, 32567ms), P4(dolu, 32769ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 14017ms), P3(dolu, 32667ms), P4(dolu, 32869ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 14117ms), P3(dolu, 32767ms), P4(dolu, 32969ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 14217ms), P3(dolu, 32868ms), P4(dolu, 33069ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 14318ms), P3(dolu, 32968ms), P4(dolu, 33169ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 14418ms), P3(dolu, 33068ms), P4(dolu, 33270ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 14518ms), P3(dolu, 33168ms), P4(dolu, 33370ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 14618ms), P3(dolu, 33268ms), P4(dolu, 33470ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 14718ms), P3(dolu, 33369ms), P4(dolu, 33570ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 14818ms), P3(dolu, 33469ms), P4(dolu, 33670ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 14919ms), P3(dolu, 33569ms), P4(dolu, 33770ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 15019ms), P3(dolu, 33669ms), P4(dolu, 33871ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 15119ms), P3(dolu, 33769ms), P4(dolu, 33971ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 15219ms), P3(dolu, 33870ms), P4(dolu, 34071ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 15320ms), P3(dolu, 33970ms), P4(dolu, 34171ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 15420ms), P3(dolu, 34070ms), P4(dolu, 34272ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 15520ms), P3(dolu, 34170ms), P4(dolu, 34372ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 15620ms), P3(dolu, 34270ms), P4(dolu, 34472ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 15720ms), P3(dolu, 34371ms), P4(dolu, 34572ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 15821ms), P3(dolu, 34471ms), P4(dolu, 34672ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 15921ms), P3(dolu, 34571ms), P4(dolu, 34773ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 16021ms), P3(dolu, 34671ms), P4(dolu, 34873ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 16121ms), P3(dolu, 34771ms), P4(dolu, 34973ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 16221ms), P3(dolu, 34872ms), P4(dolu, 35073ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 16322ms), P3(dolu, 34972ms), P4(dolu, 35173ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 16422ms), P3(dolu, 35072ms), P4(dolu, 35274ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 16522ms), P3(dolu, 35172ms), P4(dolu, 35374ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 16622ms), P3(dolu, 35273ms), P4(dolu, 35474ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 16723ms), P3(dolu, 35373ms), P4(dolu, 35574ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 16823ms), P3(dolu, 35473ms), P4(dolu, 35675ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 16923ms), P3(dolu, 35573ms), P4(dolu, 35775ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 17023ms), P3(dolu, 35673ms), P4(dolu, 35875ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 17123ms), P3(dolu, 35774ms), P4(dolu, 35975ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 17224ms), P3(dolu, 35874ms), P4(dolu, 36075ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 17324ms), P3(dolu, 35974ms), P4(dolu, 36176ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 17424ms), P3(dolu, 36074ms), P4(dolu, 36276ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 17524ms), P3(dolu, 36174ms), P4(dolu, 36376ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 17624ms), P3(dolu, 36275ms), P4(dolu, 36476ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 17725ms), P3(dolu, 36375ms), P4(dolu, 36576ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 17825ms), P3(dolu, 36475ms), P4(dolu, 36677ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 17925ms), P3(dolu, 36575ms), P4(dolu, 36777ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 18025ms), P3(dolu, 36675ms), P4(dolu, 36877ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 18125ms), P3(dolu, 36776ms), P4(dolu, 36977ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 18226ms), P3(dolu, 36876ms), P4(dolu, 37077ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 18326ms), P3(dolu, 36976ms), P4(dolu, 37178ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 18426ms), P3(dolu, 37076ms), P4(dolu, 37278ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 18526ms), P3(dolu, 37176ms), P4(dolu, 37378ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 18626ms), P3(dolu, 37277ms), P4(dolu, 37478ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 18727ms), P3(dolu, 37377ms), P4(dolu, 37578ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 18827ms), P3(dolu, 37477ms), P4(dolu, 37679ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 18927ms), P3(dolu, 37577ms), P4(dolu, 37779ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 19027ms), P3(dolu, 37678ms), P4(dolu, 37879ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 19128ms), P3(dolu, 37778ms), P4(dolu, 37979ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 19228ms), P3(dolu, 37878ms), P4(dolu, 38080ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 19328ms), P3(dolu, 37978ms), P4(dolu, 38180ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 19428ms), P3(dolu, 38079ms), P4(dolu, 38280ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 19529ms), P3(dolu, 38179ms), P4(dolu, 38380ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 19629ms), P3(dolu, 38279ms), P4(dolu, 38480ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 19729ms), P3(dolu, 38379ms), P4(dolu, 38581ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 19829ms), P3(dolu, 38479ms), P4(dolu, 38681ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 19929ms), P3(dolu, 38580ms), P4(dolu, 38781ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 20030ms), P3(dolu, 38680ms), P4(dolu, 38881ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C1 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 4 -> P1(dolu, 86ms), P2(dolu, 20130ms), P3(dolu, 38780ms), P4(dolu, 38982ms) | Kilit bekleyen: 5 | En çok beklenen kilit: A (3 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C3 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 186ms), P3(dolu, 38880ms), P4(dolu, 39082ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C1 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 287ms), P3(dolu, 38980ms), P4(dolu, 39182ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C3 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 84ms), P3(dolu, 39081ms), P4(dolu, 39282ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C1 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 185ms), P3(dolu, 39181ms), P4(dolu, 39382ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C3 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 39281ms), P4(dolu, 39483ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 82ms), P3(dolu, 39381ms), P4(dolu, 39583ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 183ms), P3(dolu, 39481ms), P4(dolu, 39683ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C3 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 283ms), P3(dolu, 39582ms), P4(dolu, 39783ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C1 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 81ms), P3(dolu, 39682ms), P4(dolu, 39883ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C3 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 181ms), P3(dolu, 39782ms), P4(dolu, 39984ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C1 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 100ms), P3(dolu, 39882ms), P4(dolu, 40084ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C3 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 200ms), P3(dolu, 39983ms), P4(dolu, 40184ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C1 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 4 -> P1(dolu, 98ms), P2(dolu, 300ms), P3(dolu, 40083ms), P4(dolu, 40284ms) | Kilit bekleyen: 5 | En çok beklenen kilit: A (3 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C3 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 4 -> P1(dolu, 198ms), P2(dolu, 400ms), P3(dolu, 40183ms), P4(dolu, 40384ms) | Kilit bekleyen: 5 | En çok beklenen kilit: A (3 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C1 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 299ms), P3(dolu, 40283ms), P4(dolu, 40485ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C3 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 399ms), P3(dolu, 40383ms), P4(dolu, 40585ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C1 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 499ms), P3(dolu, 40484ms), P4(dolu, 40685ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C3 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 599ms), P3(dolu, 40584ms), P4(dolu, 40785ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C1 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 699ms), P3(dolu, 40684ms), P4(dolu, 40886ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C3 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 4 -> P1(dolu, 800ms), P2(dolu, 94ms), P3(dolu, 40784ms), P4(dolu, 40986ms) | Kilit bekleyen: 5 | En çok beklenen kilit: A (3 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C1 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 4 -> P1(dolu, 900ms), P2(dolu, 195ms), P3(dolu, 40884ms), P4(dolu, 41086ms) | Kilit bekleyen: 5 | En çok beklenen kilit: A (3 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C3 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 4 -> P1(dolu, 1000ms), P2(dolu, 295ms), P3(dolu, 40985ms), P4(dolu, 41186ms) | Kilit bekleyen: 5 | En çok beklenen kilit: A (3 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C1 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 395ms), P3(dolu, 41085ms), P4(dolu, 41286ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C3 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 495ms), P3(dolu, 41185ms), P4(dolu, 41387ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C1 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 41285ms), P4(dolu, 41487ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C3 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 91ms), P3(dolu, 41386ms), P4(dolu, 41587ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C1 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 191ms), P3(dolu, 41486ms), P4(dolu, 41687ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C3 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 41586ms), P4(dolu, 41787ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C1 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 41686ms), P4(dolu, 41888ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C3 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 89ms), P3(dolu, 41786ms), P4(dolu, 41988ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C1 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 189ms), P3(dolu, 41886ms), P4(dolu, 42088ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C3 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 41987ms), P4(dolu, 42188ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C1 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 42087ms), P4(dolu, 42288ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C3 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 4 -> P1(dolu, 86ms), P2(dolu, 86ms), P3(dolu, 42187ms), P4(dolu, 42389ms) | Kilit bekleyen: 5 | En çok beklenen kilit: A (3 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C1 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 4 -> P1(dolu, 187ms), P2(dolu, 187ms), P3(dolu, 42287ms), P4(dolu, 42489ms) | Kilit bekleyen: 5 | En çok beklenen kilit: A (3 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 287ms), P3(dolu, 42387ms), P4(dolu, 42589ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 387ms), P3(dolu, 42488ms), P4(dolu, 42689ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 487ms), P3(dolu, 42588ms), P4(dolu, 42789ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 587ms), P3(dolu, 42688ms), P4(dolu, 42890ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 688ms), P3(dolu, 42788ms), P4(dolu, 42990ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 788ms), P3(dolu, 42888ms), P4(dolu, 43090ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 888ms), P3(dolu, 42989ms), P4(dolu, 43190ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 988ms), P3(dolu, 43089ms), P4(dolu, 43290ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 1088ms), P3(dolu, 43189ms), P4(dolu, 43391ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 1189ms), P3(dolu, 43289ms), P4(dolu, 43491ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 1289ms), P3(dolu, 43389ms), P4(dolu, 43591ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 1389ms), P3(dolu, 43490ms), P4(dolu, 43691ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 1489ms), P3(dolu, 43590ms), P4(dolu, 43791ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 1590ms), P3(dolu, 43690ms), P4(dolu, 43892ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 1690ms), P3(dolu, 43790ms), P4(dolu, 43992ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 1790ms), P3(dolu, 43891ms), P4(dolu, 44092ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 1890ms), P3(dolu, 43991ms), P4(dolu, 44193ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 1991ms), P3(dolu, 44091ms), P4(dolu, 44293ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 2091ms), P3(dolu, 44192ms), P4(dolu, 44393ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 2191ms), P3(dolu, 44292ms), P4(dolu, 44493ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 2291ms), P3(dolu, 44392ms), P4(dolu, 44594ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 2392ms), P3(dolu, 44492ms), P4(dolu, 44694ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 2492ms), P3(dolu, 44592ms), P4(dolu, 44794ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 2592ms), P3(dolu, 44693ms), P4(dolu, 44894ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 2692ms), P3(dolu, 44793ms), P4(dolu, 44995ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 2793ms), P3(dolu, 44893ms), P4(dolu, 45095ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 2893ms), P3(dolu, 44993ms), P4(dolu, 45195ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 2993ms), P3(dolu, 45094ms), P4(dolu, 45295ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 3093ms), P3(dolu, 45194ms), P4(dolu, 45395ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 3193ms), P3(dolu, 45294ms), P4(dolu, 45496ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 3294ms), P3(dolu, 45394ms), P4(dolu, 45596ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 3394ms), P3(dolu, 45494ms), P4(dolu, 45696ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 3494ms), P3(dolu, 45595ms), P4(dolu, 45796ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 3594ms), P3(dolu, 45695ms), P4(dolu, 45896ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 3694ms), P3(dolu, 45795ms), P4(dolu, 45997ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 3795ms), P3(dolu, 45895ms), P4(dolu, 46097ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 3895ms), P3(dolu, 45995ms), P4(dolu, 46197ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 3995ms), P3(dolu, 46096ms), P4(dolu, 46297ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 4095ms), P3(dolu, 46196ms), P4(dolu, 46397ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 4196ms), P3(dolu, 46296ms), P4(dolu, 46498ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 4296ms), P3(dolu, 46396ms), P4(dolu, 46598ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 4396ms), P3(dolu, 46497ms), P4(dolu, 46698ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 4496ms), P3(dolu, 46597ms), P4(dolu, 46798ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 4596ms), P3(dolu, 46697ms), P4(dolu, 46899ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 4697ms), P3(dolu, 46797ms), P4(dolu, 46999ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 4797ms), P3(dolu, 46897ms), P4(dolu, 47099ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 4897ms), P3(dolu, 46998ms), P4(dolu, 47199ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 4997ms), P3(dolu, 47098ms), P4(dolu, 47299ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 5097ms), P3(dolu, 47198ms), P4(dolu, 47400ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 5198ms), P3(dolu, 47298ms), P4(dolu, 47500ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 5298ms), P3(dolu, 47398ms), P4(dolu, 47600ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 5398ms), P3(dolu, 47499ms), P4(dolu, 47700ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 5498ms), P3(dolu, 47599ms), P4(dolu, 47800ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 5598ms), P3(dolu, 47699ms), P4(dolu, 47901ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 5699ms), P3(dolu, 47799ms), P4(dolu, 48001ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 5799ms), P3(dolu, 47899ms), P4(dolu, 48101ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 5899ms), P3(dolu, 48000ms), P4(dolu, 48201ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 5999ms), P3(dolu, 48100ms), P4(dolu, 48301ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 6099ms), P3(dolu, 48200ms), P4(dolu, 48402ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 6200ms), P3(dolu, 48300ms), P4(dolu, 48502ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 6300ms), P3(dolu, 48401ms), P4(dolu, 48602ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 6400ms), P3(dolu, 48501ms), P4(dolu, 48702ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 6500ms), P3(dolu, 48601ms), P4(dolu, 48803ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 6601ms), P3(dolu, 48701ms), P4(dolu, 48903ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 6701ms), P3(dolu, 48801ms), P4(dolu, 49003ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 6801ms), P3(dolu, 48902ms), P4(dolu, 49103ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 6901ms), P3(dolu, 49002ms), P4(dolu, 49203ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 7001ms), P3(dolu, 49102ms), P4(dolu, 49304ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 7102ms), P3(dolu, 49202ms), P4(dolu, 49404ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 7202ms), P3(dolu, 49302ms), P4(dolu, 49504ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 7302ms), P3(dolu, 49403ms), P4(dolu, 49604ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 7402ms), P3(dolu, 49503ms), P4(dolu, 49704ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 7502ms), P3(dolu, 49603ms), P4(dolu, 49804ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 7602ms), P3(dolu, 49703ms), P4(dolu, 49905ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 7703ms), P3(dolu, 49803ms), P4(dolu, 50005ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 7803ms), P3(dolu, 49903ms), P4(dolu, 50105ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 7903ms), P3(dolu, 50004ms), P4(dolu, 50205ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 8003ms), P3(dolu, 50104ms), P4(dolu, 50305ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 8103ms), P3(dolu, 50204ms), P4(dolu, 50406ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 8204ms), P3(dolu, 50304ms), P4(dolu, 50506ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 8304ms), P3(dolu, 50404ms), P4(dolu, 50606ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 8404ms), P3(dolu, 50505ms), P4(dolu, 50706ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 8504ms), P3(dolu, 50605ms), P4(dolu, 50806ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 8605ms), P3(dolu, 50705ms), P4(dolu, 50907ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 8705ms), P3(dolu, 50805ms), P4(dolu, 51007ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 8805ms), P3(dolu, 50906ms), P4(dolu, 51107ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 8905ms), P3(dolu, 51006ms), P4(dolu, 51207ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 9005ms), P3(dolu, 51106ms), P4(dolu, 51308ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 9106ms), P3(dolu, 51206ms), P4(dolu, 51408ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 9206ms), P3(dolu, 51306ms), P4(dolu, 51508ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 9306ms), P3(dolu, 51407ms), P4(dolu, 51608ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 9406ms), P3(dolu, 51507ms), P4(dolu, 51708ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 9506ms), P3(dolu, 51607ms), P4(dolu, 51809ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 9607ms), P3(dolu, 51707ms), P4(dolu, 51909ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 9707ms), P3(dolu, 51808ms), P4(dolu, 52009ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 9807ms), P3(dolu, 51908ms), P4(dolu, 52109ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 9907ms), P3(dolu, 52008ms), P4(dolu, 52209ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 10008ms), P3(dolu, 52108ms), P4(dolu, 52310ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 10108ms), P3(dolu, 52208ms), P4(dolu, 52410ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 10208ms), P3(dolu, 52309ms), P4(dolu, 52510ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 10308ms), P3(dolu, 52409ms), P4(dolu, 52610ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 10408ms), P3(dolu, 52509ms), P4(dolu, 52710ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 10509ms), P3(dolu, 52609ms), P4(dolu, 52811ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 10609ms), P3(dolu, 52709ms), P4(dolu, 52911ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 10709ms), P3(dolu, 52810ms), P4(dolu, 53011ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 10809ms), P3(dolu, 52910ms), P4(dolu, 53111ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 10909ms), P3(dolu, 53010ms), P4(dolu, 53212ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 11010ms), P3(dolu, 53110ms), P4(dolu, 53312ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 11110ms), P3(dolu, 53211ms), P4(dolu, 53412ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 11210ms), P3(dolu, 53311ms), P4(dolu, 53512ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 11310ms), P3(dolu, 53411ms), P4(dolu, 53613ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 11411ms), P3(dolu, 53511ms), P4(dolu, 53713ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C4(A) -> C3
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 11511ms), P3(dolu, 53611ms), P4(dolu, 53813ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C1 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 53712ms), P4(dolu, 53913ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C3 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 53812ms), P4(dolu, 54013ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C1 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 53912ms), P4(dolu, 54114ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C3 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 83ms), P3(dolu, 54012ms), P4(dolu, 54214ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C1 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 183ms), P3(dolu, 54112ms), P4(dolu, 54314ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C3 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 284ms), P3(dolu, 54213ms), P4(dolu, 54414ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C1 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 384ms), P3(dolu, 54313ms), P4(dolu, 54514ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C3 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 484ms), P3(dolu, 54413ms), P4(dolu, 54615ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C1 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 584ms), P3(dolu, 54513ms), P4(dolu, 54715ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C3 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 80ms), P3(dolu, 54613ms), P4(dolu, 54815ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C1 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 180ms), P3(dolu, 54714ms), P4(dolu, 54915ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C3 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 281ms), P3(dolu, 54814ms), P4(dolu, 55015ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C1 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 54914ms), P4(dolu, 55116ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C3 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 55014ms), P4(dolu, 55216ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C1 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 98ms), P3(dolu, 55114ms), P4(dolu, 55316ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C3 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P2(dolu, 198ms), P3(dolu, 55215ms), P4(dolu, 55416ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C1 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 97ms), P3(dolu, 55315ms), P4(dolu, 55516ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C3 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 197ms), P3(dolu, 55415ms), P4(dolu, 55617ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C1 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 297ms), P3(dolu, 55515ms), P4(dolu, 55717ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C3 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 397ms), P3(dolu, 55616ms), P4(dolu, 55817ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C1 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 498ms), P3(dolu, 55716ms), P4(dolu, 55917ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C3 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 598ms), P3(dolu, 55816ms), P4(dolu, 56017ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C1 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 55916ms), P4(dolu, 56118ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C3(B) -> C2(A) -> C3
+[KURTARMA] Kurban: C3 (B kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 2 -> P3(dolu, 56016ms), P4(dolu, 56218ms) | Kilit bekleyen: 7 | En çok beklenen kilit: A (5 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 92ms), P3(dolu, 56117ms), P4(dolu, 56318ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 193ms), P3(dolu, 56217ms), P4(dolu, 56418ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 293ms), P3(dolu, 56317ms), P4(dolu, 56519ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 393ms), P3(dolu, 56417ms), P4(dolu, 56619ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 493ms), P3(dolu, 56518ms), P4(dolu, 56719ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 594ms), P3(dolu, 56618ms), P4(dolu, 56819ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 694ms), P3(dolu, 56718ms), P4(dolu, 56920ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 794ms), P3(dolu, 56818ms), P4(dolu, 57020ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 894ms), P3(dolu, 56918ms), P4(dolu, 57120ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 995ms), P3(dolu, 57019ms), P4(dolu, 57220ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 1095ms), P3(dolu, 57119ms), P4(dolu, 57320ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 1195ms), P3(dolu, 57219ms), P4(dolu, 57421ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 1295ms), P3(dolu, 57319ms), P4(dolu, 57521ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 1395ms), P3(dolu, 57419ms), P4(dolu, 57621ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 1496ms), P3(dolu, 57520ms), P4(dolu, 57721ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 1596ms), P3(dolu, 57620ms), P4(dolu, 57821ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 1696ms), P3(dolu, 57720ms), P4(dolu, 57922ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 1796ms), P3(dolu, 57820ms), P4(dolu, 58022ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 1897ms), P3(dolu, 57921ms), P4(dolu, 58122ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 1997ms), P3(dolu, 58021ms), P4(dolu, 58222ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 2097ms), P3(dolu, 58121ms), P4(dolu, 58323ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 2197ms), P3(dolu, 58221ms), P4(dolu, 58423ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 2297ms), P3(dolu, 58321ms), P4(dolu, 58523ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 2398ms), P3(dolu, 58422ms), P4(dolu, 58623ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 2498ms), P3(dolu, 58522ms), P4(dolu, 58723ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 2598ms), P3(dolu, 58622ms), P4(dolu, 58824ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 2698ms), P3(dolu, 58722ms), P4(dolu, 58924ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 2798ms), P3(dolu, 58822ms), P4(dolu, 59024ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 2899ms), P3(dolu, 58923ms), P4(dolu, 59124ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C2(A) -> C1
+[KURTARMA] Kurban: C2 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 2999ms), P3(dolu, 59023ms), P4(dolu, 59224ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+[KİLİTLENME!] Döngü tespit edildi: C1(B) -> C4(A) -> C1
+[KURTARMA] Kurban: C4 (A kilidini beklemekten vazgeçip elindeki kilidi bırakacak)
+[İZLEYİCİ] Bloke: 3 -> P1(dolu, 3099ms), P3(dolu, 59123ms), P4(dolu, 59325ms) | Kilit bekleyen: 6 | En çok beklenen kilit: A (4 bekleyen)
+
+Tampon denetimi (eklenen = çıkarılan + kalan)
+  A: 49 = 44 + 5  DOĞRU
+  B: 5 = 0 + 5  DOĞRU
+
+=== PERFORMANS RAPORU (Süre: 60.001 s) ===
+
+Tampon Özeti:
+  Tampon   Kapasite    Eklenen Çıkarılan    Kalan   Eklenen/sn
+  A               5         49         44        5         0.82
+  B               5          5          0        5         0.08
+  Toplam -> Eklenen: 54 (0.90/sn), Çıkarılan: 44 (0.73/sn), Kalan: 10
+
+Kilit Çekişme Özeti:
+  Kilit         Alınma      Bekleme Bekl./Alınma
+  A                 255          714         2.80
+  B                 488          625         1.28
+  En çok çekişilen kilit: A (714 kez bekleme)
+
+İş Parçacığı Özeti:
+  Ad       Üretilen Tüketilen KilitBk(ms)   Bloke(ms)    BekSy  OrtBk(ms) İşlem/sn Durum
+  P1             26        0    37905.82    21861.35       44   1358.345       0.43 Bitti
+  P2             23        0    35869.86    23915.78       40   1494.641       0.38 Bitti
+  P3              3        0      775.55    59226.20        4  15000.439       0.05 Bitti
+  P4              2        0      583.99    59427.70        3  20003.899       0.03 Bitti
+  C1              0        0    56398.14        0.00      147    383.661       0.00 Bitti
+  C2              0        0    48256.85        0.00      473    102.023       0.00 Bitti
+  C3              0        0    56417.17        0.00      147    383.790       0.00 Bitti
+  C4              0        0    48224.76        0.00      473    101.955       0.00 Bitti
+  C5              0       44    56970.77     2598.46       46   1294.983       0.73 Bitti
+  Toplam -> Kilit bekleme: 341402.93 ms, Tampon bloke: 167029.50 ms
+
+Kilitlenme İzleme Özeti:
+  Tarama sayısı          : 599 (100 ms aralıkla)
+  Tespit edilen kilitlenme: 598
+  Kurtarılan kilitlenme  : 598
+  Anlık en çok beklenen kilit: A (aynı anda 5 bekleyen)
+
+Ayrıntılı log: /tmp/deney3.log
