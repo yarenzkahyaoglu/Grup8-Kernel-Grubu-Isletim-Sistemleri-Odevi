@@ -3,57 +3,59 @@
 [İZLEYİCİ] Bloke: 0 | Kilit bekleyen: 0 | En çok beklenen kilit: yok
 [İZLEYİCİ] Bloke: 0 | Kilit bekleyen: 0 | En çok beklenen kilit: yok
 [İZLEYİCİ] Bloke: 0 | Kilit bekleyen: 0 | En çok beklenen kilit: yok
-[İZLEYİCİ] Bloke: 1 -> C9(boş, 0ms) | Kilit bekleyen: 0 | En çok beklenen kilit: yok
-[İZLEYİCİ] Bloke: 0 | Kilit bekleyen: 0 | En çok beklenen kilit: yok
-[İZLEYİCİ] Bloke: 1 -> C6(boş, 0ms) | Kilit bekleyen: 0 | En çok beklenen kilit: yok
 [İZLEYİCİ] Bloke: 0 | Kilit bekleyen: 0 | En çok beklenen kilit: yok
 [İZLEYİCİ] Bloke: 0 | Kilit bekleyen: 0 | En çok beklenen kilit: yok
 [İZLEYİCİ] Bloke: 0 | Kilit bekleyen: 0 | En çok beklenen kilit: yok
-[İZLEYİCİ] Bloke: 0 | Kilit bekleyen: 1 | En çok beklenen kilit: A (1 bekleyen)
+[İZLEYİCİ] Bloke: 0 | Kilit bekleyen: 0 | En çok beklenen kilit: yok
+[İZLEYİCİ] Bloke: 0 | Kilit bekleyen: 0 | En çok beklenen kilit: yok
+[İZLEYİCİ] Bloke: 0 | Kilit bekleyen: 0 | En çok beklenen kilit: yok
+[İZLEYİCİ] Bloke: 0 | Kilit bekleyen: 0 | En çok beklenen kilit: yok
 
 Tampon denetimi (eklenen = çıkarılan + kalan)
-  A: 56839 = 56838 + 1  DOĞRU
+  A: 58702 = 58702 + 0  DOĞRU
 
-=== PERFORMANS RAPORU (Süre: 60.005 s) ===
+=== PERFORMANS RAPORU (Süre: 60.002 s) ===
 
 Tampon Özeti:
   Tampon   Kapasite    Eklenen Çıkarılan    Kalan   Eklenen/sn
-  A              20      56839      56838        1       947.24
-  Toplam -> Eklenen: 56839 (947.24/sn), Çıkarılan: 56838 (947.22/sn), Kalan: 1
+  A              20      58702      58702        0       978.34
+  Toplam -> Eklenen: 58702 (978.34/sn), Çıkarılan: 58702 (978.34/sn), Kalan: 0
 
 Kilit Çekişme Özeti:
   Kilit         Alınma      Bekleme Bekl./Alınma
-  A              113677        28039         0.25
-  En çok çekişilen kilit: A (28039 kez bekleme)
+  A              117404        20502         0.17
+  En çok çekişilen kilit: A (20502 kez bekleme)
 
 İş Parçacığı Özeti:
   Ad       Üretilen Tüketilen KilitBk(ms)   Bloke(ms)    BekSy  OrtBk(ms) İşlem/sn Durum
-  P1           5686        0      771.38        0.00     1709      0.451      94.76 Bitti
-  P2           5679        0      788.32        0.00     1681      0.469      94.64 Bitti
-  P3           5685        0      786.34        0.00     1685      0.467      94.74 Bitti
-  P4           5691        0      743.51        0.00     1643      0.453      94.84 Bitti
-  P5           5684        0      764.49        0.00     1687      0.453      94.73 Bitti
-  P6           5685        0      757.12        0.00     1664      0.455      94.74 Bitti
-  P7           5682        0      757.32        0.00     1691      0.448      94.69 Bitti
-  P8           5678        0      803.62        0.00     1693      0.475      94.63 Bitti
-  P9           5684        0      785.24        0.00     1709      0.459      94.73 Bitti
-  P10          5685        0      786.20        0.00     1683      0.467      94.74 Bitti
-  C1              0     5687      512.03      497.25     2306      0.438      94.78 Bitti
-  C2              0     5683      522.14      528.52     2411      0.436      94.71 Bitti
-  C3              0     5685      486.95      535.24     2268      0.451      94.74 Bitti
-  C4              0     5685      510.56      517.88     2293      0.449      94.74 Bitti
-  C5              0     5681      535.60      561.61     2436      0.450      94.68 Bitti
-  C6              0     5684      524.89      535.77     2274      0.466      94.73 Bitti
-  C7              0     5685      533.97      527.86     2356      0.451      94.74 Bitti
-  C8              0     5685      541.54      536.20     2366      0.456      94.74 Bitti
-  C9              0     5678      546.52      544.52     2310      0.472      94.63 Bitti
-  C10             0     5685      484.73      541.93     2212      0.464      94.74 Bitti
-  Toplam -> Kilit bekleme: 12942.46 ms, Tampon bloke: 5326.76 ms
+  P1           5872        0      193.06        0.00     1200      0.161      97.86 Bitti
+  P2           5868        0      196.69        0.00     1275      0.154      97.80 Bitti
+  P3           5870        0      209.83        0.00     1254      0.167      97.83 Bitti
+  P4           5870        0      216.63        0.00     1238      0.175      97.83 Bitti
+  P5           5870        0      207.84        0.00     1222      0.170      97.83 Bitti
+  P6           5867        0      234.12        0.00     1311      0.179      97.78 Bitti
+  P7           5871        0      219.17        0.00     1201      0.182      97.85 Bitti
+  P8           5870        0      209.81        0.00     1212      0.173      97.83 Bitti
+  P9           5871        0      176.97        0.00     1180      0.150      97.85 Bitti
+  P10          5873        0      187.96        0.00     1129      0.166      97.88 Bitti
+  C1              0     5869      177.89      135.54     1554      0.202      97.81 Bitti
+  C2              0     5872      146.85      164.59     1770      0.176      97.86 Bitti
+  C3              0     5872      161.73      140.93     1743      0.174      97.86 Bitti
+  C4              0     5871      163.77      144.92     1613      0.191      97.85 Bitti
+  C5              0     5871      167.67      113.26     1506      0.187      97.85 Bitti
+  C6              0     5871      159.85      150.99     1725      0.180      97.85 Bitti
+  C7              0     5869      161.82      167.01     1741      0.189      97.81 Bitti
+  C8              0     5870      151.77      147.76     1646      0.182      97.83 Bitti
+  C9              0     5866      162.63      168.78     1720      0.193      97.76 Bitti
+  C10             0     5871      172.49      128.07     1587      0.189      97.85 Bitti
+  Toplam -> Kilit bekleme: 3678.56 ms, Tampon bloke: 1461.85 ms
+  Genel ortalama bekleme: 0.178 ms (28827 bekleyiş)
 
 Kilitlenme İzleme Özeti:
-  Tarama sayısı          : 598 (100 ms aralıkla)
+  Tarama sayısı          : 599 (100 ms aralıkla)
   Tespit edilen kilitlenme: 0
   Kurtarılan kilitlenme  : 0
-  Anlık en çok beklenen kilit: A (aynı anda 9 bekleyen)
+  Kilitlenme sıklığı     : 0.00 /sn
+  Anlık en çok beklenen kilit: A (aynı anda 7 bekleyen)
 
 Ayrıntılı log: calisma.log
