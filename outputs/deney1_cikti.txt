@@ -1,1 +1,45 @@
-bash: ,./uygulama: No such file or directory
+4 iş parçacığı, 1 tampon, 60 saniye çalışıyor...
+[İZLEYİCİ] Bloke: 0 | Kilit bekleyen: 0 | En çok beklenen kilit: yok
+[İZLEYİCİ] Bloke: 0 | Kilit bekleyen: 0 | En çok beklenen kilit: yok
+[İZLEYİCİ] Bloke: 0 | Kilit bekleyen: 0 | En çok beklenen kilit: yok
+[İZLEYİCİ] Bloke: 0 | Kilit bekleyen: 0 | En çok beklenen kilit: yok
+[İZLEYİCİ] Bloke: 0 | Kilit bekleyen: 0 | En çok beklenen kilit: yok
+[İZLEYİCİ] Bloke: 0 | Kilit bekleyen: 0 | En çok beklenen kilit: yok
+[İZLEYİCİ] Bloke: 0 | Kilit bekleyen: 0 | En çok beklenen kilit: yok
+[İZLEYİCİ] Bloke: 0 | Kilit bekleyen: 0 | En çok beklenen kilit: yok
+[İZLEYİCİ] Bloke: 0 | Kilit bekleyen: 0 | En çok beklenen kilit: yok
+[İZLEYİCİ] Bloke: 0 | Kilit bekleyen: 0 | En çok beklenen kilit: yok
+[İZLEYİCİ] Bloke: 0 | Kilit bekleyen: 0 | En çok beklenen kilit: yok
+
+Tampon denetimi (eklenen = çıkarılan + kalan)
+  A: 11499 = 11499 + 0  DOĞRU
+
+=== PERFORMANS RAPORU (Süre: 60.001 s) ===
+
+Tampon Özeti:
+  Tampon   Kapasite    Eklenen Çıkarılan    Kalan   Eklenen/sn
+  A               6      11499      11499        0       191.65
+  Toplam -> Eklenen: 11499 (191.65/sn), Çıkarılan: 11499 (191.65/sn), Kalan: 0
+
+Kilit Çekişme Özeti:
+  Kilit         Alınma      Bekleme Bekl./Alınma
+  A               22998         4864         0.21
+  En çok çekişilen kilit: A (4864 kez bekleme)
+
+İş Parçacığı Özeti:
+  Ad       Üretilen Tüketilen KilitBk(ms)   Bloke(ms)    BekSy  OrtBk(ms) İşlem/sn Durum
+  P1           5749        0      416.38        0.00     1795      0.232      95.82 Bitti
+  P2           5750        0      378.77        0.00     1780      0.213      95.83 Bitti
+  C1              0     5749      159.52      492.44     2691      0.242      95.82 Bitti
+  C2              0     5750      149.40      492.44     2647      0.242      95.83 Bitti
+  Toplam -> Kilit bekleme: 1104.07 ms, Tampon bloke: 984.88 ms
+  Genel ortalama bekleme: 0.234 ms (8913 bekleyiş)
+
+Kilitlenme İzleme Özeti:
+  Tarama sayısı          : 598 (100 ms aralıkla)
+  Tespit edilen kilitlenme: 0
+  Kurtarılan kilitlenme  : 0
+  Kilitlenme sıklığı     : 0.00 /sn
+  Anlık en çok beklenen kilit: A (aynı anda 2 bekleyen)
+
+Ayrıntılı log: calisma.log
