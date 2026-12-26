@@ -15,7 +15,6 @@
 
 #include "deadlock.h"
 
-#include <errno.h>
 #include <pthread.h>
 #include <stdio.h>
 #include <string.h>
@@ -23,8 +22,8 @@
 
 #include "common/utils.h"
 
-#define MONITOR_INTERVAL_MS   100  /* tarama aralığı (ms) */
-#define TERMINAL_SUMMARY_TICKS 50  /* 50 * 100 ms = 5 saniyede bir özet */
+#define MONITOR_INTERVAL_MS    100  /* tarama aralığı (ms) */
+#define TERMINAL_SUMMARY_TICKS 50   /* 50 * 100 ms = 5 saniyede bir özet */
 
 /* Üç renkli DFS düğüm durumları */
 enum {
@@ -78,14 +77,14 @@ void deadlock_build_graph(const SyncSnapshot *snap, WaitForGraph *graph)
     }
 }
 
-static bool dfs_visit(const WaitForGraph *graph, int u,
+static bool dfs_visit(const WaitForGraph *graph, int node_count, int u,
                       int *color, int *stack, int *stack_top,
                       int *cycle_nodes, int *cycle_len)
 {
     color[u] = COLOR_GRAY;
     stack[(*stack_top)++] = u;
 
-    for (int v = 0; v < graph->node_count; v++) {
+    for (int v = 0; v < node_count; v++) {
         if (!graph->adj[u][v])
             continue;
 
@@ -107,7 +106,7 @@ static bool dfs_visit(const WaitForGraph *graph, int u,
         }
 
         if (color[v] == COLOR_WHITE) {
-            if (dfs_visit(graph, v, color, stack, stack_top,
+            if (dfs_visit(graph, node_count, v, color, stack, stack_top,
                           cycle_nodes, cycle_len)) {
                 return true;
             }
@@ -131,21 +130,13 @@ bool deadlock_find_cycle(const WaitForGraph *graph,
     if (n > SYNC_MAX_THREADS)
         n = SYNC_MAX_THREADS;
 
-    /* Sınırlandırılmış geçici kopya yerine doğrudan boyutu n olan güvenli DFS */
-    WaitForGraph bounded;
-    bounded.node_count = n;
-    for (int i = 0; i < n; i++) {
-        for (int j = 0; j < n; j++)
-            bounded.adj[i][j] = graph->adj[i][j];
-    }
-
     int color[SYNC_MAX_THREADS] = {0};
     int stack[SYNC_MAX_THREADS];
     int stack_top = 0;
 
     for (int i = 0; i < n; i++) {
         if (color[i] == COLOR_WHITE) {
-            if (dfs_visit(&bounded, i, color, stack, &stack_top,
+            if (dfs_visit(graph, n, i, color, stack, &stack_top,
                           cycle_nodes, cycle_len)) {
                 return true;
             }
@@ -358,10 +349,10 @@ static bool sleep_or_stop(int interval_ms)
 
     pthread_mutex_lock(&monitor_mutex);
     while (!monitor_stop) {
-        int rc = pthread_cond_timedwait(&monitor_cond, &monitor_mutex,
-                                        &deadline);
-        if (rc == ETIMEDOUT || rc != 0)
+        if (pthread_cond_timedwait(&monitor_cond, &monitor_mutex,
+                                   &deadline) != 0) {
             break;
+        }
     }
     bool stopping = monitor_stop;
     pthread_mutex_unlock(&monitor_mutex);

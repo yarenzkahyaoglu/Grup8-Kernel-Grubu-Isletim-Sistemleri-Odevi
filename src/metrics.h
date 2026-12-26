@@ -2,31 +2,17 @@
  * metrics.h - Performans ölçümleri ve raporlama modülü
  *
  * İş parçacığı başına üretilen/tüketilen öğe sayısını, kilit bekleme ve
- * tampon bloke sürelerini takip eder. Süre ölçümleri CLOCK_MONOTONIC
- * kullanır; böylece sistem saati değişse bile ölçümler geriye gitmez.
+ * tampon bloke sürelerini takip eder.
  */
 #ifndef METRICS_H
 #define METRICS_H
 
-#include <time.h>
-
 #include "buffer.h"
 #include "sync.h"
-
-/* Doğrudan CLOCK_MONOTONIC ile süre ölçmek için yardımcı kronometre */
-typedef struct {
-    struct timespec start;
-} MetricsTimer;
 
 /* Sayaçları sıfırlar. İstenirse simülasyon başında çağrılabilir;
    çağrılmasa bile statik atomik sayaçlar 0 olarak başlar. */
 void metrics_init(void);
-
-/* Kronometreyi başlatır */
-void metrics_timer_start(MetricsTimer *timer);
-
-/* Kronometrenin başlangıcından bu yana geçen süreyi milisaniye döner */
-double metrics_timer_elapsed_ms(const MetricsTimer *timer);
 
 /* Verilen iş parçacığının (sync_thread_register dönüşü) bir öğe ürettiğini
    veya tükettiğini atomik olarak kaydeder. */
