@@ -1,7 +1,16 @@
 # Kernel Grubu - İşletim Sistemleri Dönem Projesi
 
-Sakarya Üniversitesi Bilgisayar Mühendisliği, 2026-2027 Güz
+Sakarya Üniversitesi Bilgisayar Mühendisliği, 2026-2027 Güz Dönemi
 
+## Grup üyeleri
+
+| Üye | Öğrenci No | Sorumluluk | 
+|---|---|---|
+| Yaren Naz Kahyaoğlu | B241210094| Tampon, senkronizasyon, loglama, ana program, Makefile |
+| Serinay Kuyu | B241210030|  Yapılandırma ayrıştırıcısı, üretici ve tüketici, Deney 1, 2, 4 |
+| Yaren Ceylan | B241210090 | Kilitlenme tespiti, performans ölçümleri, Deney 3, 5 |
+
+## Proje Hakkında
 Sınırlı tamponlar üzerinde çalışan çok iş parçacıklı bir üretici-tüketici sistemi. Program, bekleme grafiği (wait-for graph) ile kilitlenmeleri çalışma sırasında tespit eder ve çözer, sonunda performans raporu yazdırır. C dilinde, POSIX iş parçacıkları (pthread) ile yazılmıştır.
 
 ## Derleme ve çalıştırma
@@ -59,7 +68,6 @@ Her deney 60 saniye sürer. Yapılandırmalar `configs/`, terminal çıktıları
 | 4. Darboğaz | 4 (50 ms) | 10 (10 ms) | A[5] |
 | 5. Döngüsel bağımlılık | 2 (100 ms) | 10 (10 ms) | A[5], B[5] |
 
-`outputs/ornek_log.txt`, Deney 3 yapılandırmasıyla alınan bir olay logunun ilk 200 satırıdır.
 
 ## Dizin yapısı
 
@@ -83,11 +91,3 @@ Birim testleri şöyle çalıştırılır:
 gcc -std=gnu11 -pthread -Isrc tests/deadlock_test.c src/deadlock.c src/sync.c src/common/utils.c -o build/deadlock_test
 ./build/deadlock_test
 ```
-
-## Grup üyeleri
-
-| Üye | Öğrenci No | Sorumluluk | 
-|---|---|---|
-| Yaren Naz Kahyaoğlu | B241210094| Tampon, senkronizasyon, loglama, ana program, Makefile |
-| Serinay Kuyu | B241210030|  Yapılandırma ayrıştırıcısı, üretici ve tüketici, Deney 1, 2, 4 |
-| Yaren Ceylan | B241210090 | Kilitlenme tespiti, performans ölçümleri, Deney 3, 5 |
