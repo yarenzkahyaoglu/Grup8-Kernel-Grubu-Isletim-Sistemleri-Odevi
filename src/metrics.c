@@ -19,6 +19,7 @@
 static _Atomic unsigned long produced_counts[SYNC_MAX_THREADS];
 static _Atomic unsigned long consumed_counts[SYNC_MAX_THREADS];
 
+/* Bütün sayaçları sıfırlar */
 void metrics_init(void)
 {
     for (int i = 0; i < SYNC_MAX_THREADS; i++) {
@@ -27,6 +28,7 @@ void metrics_init(void)
     }
 }
 
+/* Başlangıç anını kaydeder */
 void metrics_timer_start(MetricsTimer *timer)
 {
     if (timer == NULL)
@@ -34,6 +36,7 @@ void metrics_timer_start(MetricsTimer *timer)
     clock_gettime(CLOCK_MONOTONIC, &timer->start);
 }
 
+/* Saniye ve nanosaniye farklarını ayrı alıp milisaniyeye çevirir */
 double metrics_timer_elapsed_ms(const MetricsTimer *timer)
 {
     if (timer == NULL)
@@ -47,13 +50,17 @@ double metrics_timer_elapsed_ms(const MetricsTimer *timer)
     return sec * 1000.0 + nsec / 1000000.0;
 }
 
+/* Her iş parçacığı yalnızca kendi sayacını artırır. Atomik toplama,
+   sayaç rapor için okunurken de değerin tutarlı kalmasını sağlar. */
 void metrics_record_produced(int thread_id)
 {
+    /* Kayıtsız iş parçacığı (SYNC_NONE) dizinin dışına yazmasın */
     if (thread_id < 0 || thread_id >= SYNC_MAX_THREADS)
         return;
     atomic_fetch_add(&produced_counts[thread_id], 1UL);
 }
 
+/* Tüketim sayacı; üretim sayacıyla aynı kurallar geçerlidir */
 void metrics_record_consumed(int thread_id)
 {
     if (thread_id < 0 || thread_id >= SYNC_MAX_THREADS)
@@ -74,6 +81,11 @@ static const char *state_label(ThreadState state)
     }
 }
 
+/*
+ * Raporu dört bölümde yazar: tampon özeti (verim), kilit çekişmesi,
+ * iş parçacığı bekleme süreleri ve kilitlenme sıklığı.
+ * Bütün iş parçacıkları bittikten sonra çağrıldığı için sayılar değişmez.
+ */
 void metrics_report(Buffer *buffers, int buffer_count, double elapsed_ms)
 {
     SyncSnapshot snap;
@@ -82,6 +94,7 @@ void metrics_report(Buffer *buffers, int buffer_count, double elapsed_ms)
     sync_snapshot(&snap);
     deadlock_get_stats(&dl_stats);
 
+     /* Süre 0 ise aşağıdaki oranlarda sıfıra bölme yapılmaz, 0 yazılır */
     double elapsed_sec = (elapsed_ms > 0.0) ? (elapsed_ms / 1000.0) : 0.0;
 
     /* 1) Tampon özeti */
@@ -101,6 +114,7 @@ void metrics_report(Buffer *buffers, int buffer_count, double elapsed_ms)
         sum_get += get;
         sum_count += count;
 
+        /* Tamponun verimi: saniyede eklenen öğe sayısı */
         double rate = (elapsed_sec > 0.0) ? ((double)put / elapsed_sec) : 0.0;
         printf("  %-8s %8d %10lu %10lu %8d %12.2f\n",
                buffers[i].name, buffers[i].capacity, put, get, count, rate);
@@ -118,6 +132,8 @@ void metrics_report(Buffer *buffers, int buffer_count, double elapsed_ms)
            "Kilit", "Alınma", "Bekleme", "Bekl./Alınma");
     for (int i = 0; i < snap.lock_count; i++) {
         const LockInfo *li = &snap.locks[i];
+        /* Alınma başına düşen bekleme. Kurban seçilenler bekleyip kilidi
+           alamadan vazgeçtiği için Deney 3'te 1'i aşabilir. */
         double ratio = (li->acquire_count > 0)
                            ? ((double)li->contention_count /
                               (double)li->acquire_count)
@@ -143,6 +159,7 @@ void metrics_report(Buffer *buffers, int buffer_count, double elapsed_ms)
     unsigned long sum_thread_cons = 0;
     double sum_lock_wait = 0.0;
     double sum_cond_wait = 0.0;
+    unsigned long sum_wait_count = 0;
 
     printf("\nİş Parçacığı Özeti:\n");
     printf("  %-8s %8s %8s %11s %11s %8s %10s %10s %s\n",
@@ -163,6 +180,7 @@ void metrics_report(Buffer *buffers, int buffer_count, double elapsed_ms)
                  ti->state == THREAD_WAIT_NOT_EMPTY)
             cond_wait += ti->waiting_ms;
 
+        /* Ortalama bekleme: iki türün toplam süresi / bekleyiş sayısı */
         double total_wait = lock_wait + cond_wait;
         double avg_wait = (ti->wait_count > 0)
                               ? (total_wait / (double)ti->wait_count)
@@ -175,6 +193,7 @@ void metrics_report(Buffer *buffers, int buffer_count, double elapsed_ms)
         sum_thread_cons += cons;
         sum_lock_wait += lock_wait;
         sum_cond_wait += cond_wait;
+        sum_wait_count += ti->wait_count;
 
         printf("  %-8s %8lu %8lu %11.2f %11.2f %8lu %10.3f %10.2f %s\n",
                ti->name, prod, cons, lock_wait, cond_wait,
@@ -183,6 +202,14 @@ void metrics_report(Buffer *buffers, int buffer_count, double elapsed_ms)
 
     printf("  Toplam -> Kilit bekleme: %.2f ms, Tampon bloke: %.2f ms\n",
            sum_lock_wait, sum_cond_wait);
+
+    /* Deneyleri tek sayıyla karşılaştırmak için sistem geneli ortalama */
+    double overall_avg = (sum_wait_count > 0)
+                             ? ((sum_lock_wait + sum_cond_wait) /
+                                (double)sum_wait_count)
+                             : 0.0;
+    printf("  Genel ortalama bekleme: %.3f ms (%lu bekleyiş)\n",
+           overall_avg, sum_wait_count);
 
     if (sum_thread_prod == 0 && sum_thread_cons == 0 &&
         (sum_put > 0 || sum_get > 0)) {
@@ -196,6 +223,12 @@ void metrics_report(Buffer *buffers, int buffer_count, double elapsed_ms)
            dl_stats.check_count);
     printf("  Tespit edilen kilitlenme: %lu\n", dl_stats.detected_count);
     printf("  Kurtarılan kilitlenme  : %lu\n", dl_stats.recovered_count);
+    /* Tarama başına en fazla bir döngü sayıldığı için 100 ms aralıkta
+       ölçülebilecek en yüksek sıklık saniyede 10'dur. */
+    double dl_rate = (elapsed_sec > 0.0)
+                         ? ((double)dl_stats.detected_count / elapsed_sec)
+                         : 0.0;
+    printf("  Kilitlenme sıklığı     : %.2f /sn\n", dl_rate);
     if (dl_stats.max_waiters_seen > 0) {
         printf("  Anlık en çok beklenen kilit: %s (aynı anda %lu bekleyen)\n",
                dl_stats.max_waiters_lock_name, dl_stats.max_waiters_seen);

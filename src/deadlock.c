@@ -240,33 +240,50 @@ static int find_most_waited_lock(const SyncSnapshot *snap)
     return best;
 }
 
-/* Bloke olanları ve en çok beklenen kilidi özetler */
+/*
+ * Bloke olanları ve en çok beklenen kilidi özetler. Bir iş parçacığı kilit
+ * beklerken de, dolu/boş tamponda beklerken de blokedir; bu yüzden ikisi de
+ * listelenir. Kilit bekleyenlerin sayısı ayrıca verilir, çünkü kilitlenme
+ * yalnızca onların arasında oluşabilir.
+ */
 static void report_status(const SyncSnapshot *snap, bool to_terminal)
 {
     int blocked_count = 0;
     int lock_wait_count = 0;
-    char blocked_list[256];
+    char blocked_list[4096];   /* 64 iş parçacığının hepsi bloke olsa da sığar */
     size_t pos = 0;
     blocked_list[0] = '\0';
 
     for (int i = 0; i < snap->thread_count; i++) {
         const ThreadInfo *ti = &snap->threads[i];
+        const char *reason;
+
         if (ti->state == THREAD_WAIT_LOCK) {
             lock_wait_count++;
-        } else if (ti->state == THREAD_WAIT_NOT_FULL ||
-                   ti->state == THREAD_WAIT_NOT_EMPTY) {
-            blocked_count++;
-            const char *reason = (ti->state == THREAD_WAIT_NOT_FULL)
-                                     ? "dolu"
-                                     : "boş";
-            int written = snprintf(blocked_list + pos,
-                                   sizeof blocked_list - pos,
-                                   "%s%s(%s, %.0fms)",
-                                   (blocked_count > 1) ? ", " : "",
-                                   ti->name, reason, ti->waiting_ms);
-            if (written > 0 && (size_t)written < sizeof blocked_list - pos)
-                pos += (size_t)written;
+            reason = "kilidi";
+        } else if (ti->state == THREAD_WAIT_NOT_FULL) {
+            reason = "dolu";
+        } else if (ti->state == THREAD_WAIT_NOT_EMPTY) {
+            reason = "boş";
+        } else {
+            continue;   /* çalışıyor veya bitti: bloke değil */
         }
+        blocked_count++;
+
+        /* Beklenen kilidin adı, tamponun adıyla aynıdır: "C1(B kilidi, 80ms)" */
+        int lid = ti->waiting_lock;
+        const char *lname = (lid >= 0 && lid < snap->lock_count)
+                                ? snap->locks[lid].name
+                                : "?";
+        int written = snprintf(blocked_list + pos,
+                               sizeof blocked_list - pos,
+                               "%s%s(%s %s, %.0fms)",
+                               (blocked_count > 1) ? ", " : "",
+                               ti->name, lname, reason, ti->waiting_ms);
+        if (written > 0 && (size_t)written < sizeof blocked_list - pos)
+            pos += (size_t)written;
+        else
+            blocked_list[pos] = '\0';
     }
 
     int most_waited = find_most_waited_lock(snap);
@@ -284,8 +301,8 @@ static void report_status(const SyncSnapshot *snap, bool to_terminal)
         pthread_mutex_unlock(&stats_mutex);
     }
 
-    /* Log dosyasına yalnızca bekleyen/bloke varsa veya özet anında yaz */
-    if (blocked_count > 0 || lock_wait_count > 0 || to_terminal) {
+    /* Log dosyasına yalnızca bloke varsa veya özet anında yaz */
+    if (blocked_count > 0 || to_terminal) {
         if (most_waited != SYNC_NONE) {
             log_event("[İZLEYİCİ] Bloke: %d [%s], Kilit bekleyen: %d, "
                       "En çok beklenen kilit: %s (%d bekleyen)",
